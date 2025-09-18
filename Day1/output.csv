@@ -1,0 +1,4 @@
+id,name,age,city,skills
+1,Harish,28,Hyderabad,"Python,SQL,AWS"
+2,Ravi,25,Bangalore,"Java,Kafka,Spark"
+3,Sneha,27,Chennai,"Python,Pandas,Airflow"

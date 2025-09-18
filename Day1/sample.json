@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Harish",
+    "age": 28,
+    "city": "Hyderabad",
+    "skills": ["Python", "SQL", "AWS"]
+  },
+  {
+    "id": 2,
+    "name": "Ravi",
+    "age": 25,
+    "city": "Bangalore",
+    "skills": ["Java", "Kafka", "Spark"]
+  },
+  {
+    "id": 3,
+    "name": "Sneha",
+    "age": 27,
+    "city": "Chennai",
+    "skills": ["Python", "Pandas", "Airflow"]
+  }
+]
+
